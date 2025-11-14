@@ -1,0 +1,7 @@
+package TP8.exceptions;
+
+public class EdadInvalidaException extends Exception {
+    public EdadInvalidaException(String mensaje) {
+        super(mensaje);
+    }
+}
